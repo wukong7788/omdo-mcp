@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.omdo/omdo",
+  "title": "OMDO SEC Financial Facts & Audit",
+  "description": "Point-in-time SEC EDGAR financials, ADR ratios, N-PORT holdings & Decimal claim audit.",
+  "version": "0.8.0",
+  "websiteUrl": "https://omdo.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://omdo.dev/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "OMDO API key (free 500 req/mo tier available at https://omdo.dev/dashboard/)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
